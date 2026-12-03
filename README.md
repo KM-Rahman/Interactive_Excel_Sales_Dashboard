@@ -94,16 +94,16 @@ Interactive_Excel_Sales_Dashboard/
 ## Screenshots
 
 ### Main Dashboard
-![Interactive Sales Dashboard](Screenshots/Interactive_Sales_Dashboard.png)
+![Interactive Sales Dashboard](screenshots/Interactive_Sales_Dashboard.png)
 
 ### Master Data
-![Master Data worksheet](Screenshots/Master_Data.png)
+![Master Data worksheet](screenshots/Master_Data.png)
 
 ### Top Sales
-![Top Sales worksheet](Screenshots/Top_Sales.png)
+![Top Sales worksheet](screenshots/Top_Sales.png)
 
 ### Sales Trendline
-![Sales Trendline worksheet](Screenshots/Sales_Trendline.png)
+![Sales Trendline worksheet](screenshots/Sales_Trendline.png)
 
 ## Case study
 
